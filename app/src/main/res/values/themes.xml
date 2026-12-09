@@ -28,8 +28,6 @@
         <item name="colorError">@color/error</item>
         <item name="colorOnError">@color/onError</item>
 
-        <item name="colorScrim">@color/scrim</item>
-
         <!-- Shape appearance (Expressive: more rounded) -->
         <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.MusicApp.SmallComponent</item>
         <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.MusicApp.MediumComponent</item>
@@ -140,7 +138,7 @@
 
     <!-- Circular button background for play/pause in Now Playing -->
     <style name="Widget.MusicApp.CircularButton" parent="Widget.Material3.Button.ElevatedButton">
-        <item name="cornerRadius">50%</item>
+        <item name="cornerRadius">100dp</item>
         <item name="android:insetTop">0dp</item>
         <item name="android:insetBottom">0dp</item>
         <item name="android:insetLeft">0dp</item>
