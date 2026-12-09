@@ -1,5 +1,5 @@
 <resources>
-    <!-- Base theme -->
+    <!-- Base theme - Pixel style dark -->
     <style name="Theme.MusicApp" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Primary colors -->
         <item name="colorPrimary">@color/primary</item>
@@ -15,6 +15,7 @@
         <item name="colorTertiary">@color/tertiary</item>
         <item name="colorOnTertiary">@color/onTertiary</item>
 
+        <!-- Surface colors - dark -->
         <item name="colorSurface">@color/surface</item>
         <item name="colorOnSurface">@color/onSurface</item>
         <item name="colorSurfaceContainer">@color/surfaceContainer</item>
@@ -28,12 +29,12 @@
         <item name="colorError">@color/error</item>
         <item name="colorOnError">@color/onError</item>
 
-        <!-- Shape appearance (Expressive: more rounded) -->
+        <!-- Shape appearance - Pixel style: soft rounded corners -->
         <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.MusicApp.SmallComponent</item>
         <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.MusicApp.MediumComponent</item>
         <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.MusicApp.LargeComponent</item>
 
-        <!-- Typography (Expressive: larger, rounder) -->
+        <!-- Typography - clean, readable -->
         <item name="textAppearanceHeadlineLarge">@style/TextAppearance.MusicApp.HeadlineLarge</item>
         <item name="textAppearanceHeadlineMedium">@style/TextAppearance.MusicApp.HeadlineMedium</item>
         <item name="textAppearanceHeadlineSmall">@style/TextAppearance.MusicApp.HeadlineSmall</item>
@@ -47,50 +48,51 @@
         <item name="textAppearanceLabelMedium">@style/TextAppearance.MusicApp.LabelMedium</item>
         <item name="textAppearanceLabelSmall">@style/TextAppearance.MusicApp.LabelSmall</item>
 
-        <!-- Window -->
-        <item name="android:windowLightStatusBar">true</item>
-        <item name="android:windowLightNavigationBar">true</item>
+        <!-- Window - dark status/navigation bars -->
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/surface</item>
     </style>
 
     <!-- Toolbar style -->
     <style name="Theme.MusicApp.AppBarOverlay" parent="ThemeOverlay.Material3.Dark.ActionBar" />
 
-    <!-- Shape Appearance (Expressive: 28dp large) -->
+    <!-- Shape Appearance - Pixel style: soft rounded corners -->
     <style name="ShapeAppearance.MusicApp.SmallComponent" parent="ShapeAppearance.Material3.SmallComponent">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">4dp</item>
+        <item name="cornerSize">8dp</item>
     </style>
 
     <style name="ShapeAppearance.MusicApp.MediumComponent" parent="ShapeAppearance.Material3.MediumComponent">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">16dp</item>
+        <item name="cornerSize">12dp</item>
     </style>
 
     <style name="ShapeAppearance.MusicApp.LargeComponent" parent="ShapeAppearance.Material3.LargeComponent">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">28dp</item>
+        <item name="cornerSize">16dp</item>
     </style>
 
-    <!-- Typography (Expressive) -->
+    <!-- Typography - clean -->
     <style name="TextAppearance.MusicApp.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
-        <item name="android:textSize">57sp</item>
-        <item name="android:fontWeight">700</item>
-        <item name="android:letterSpacing">-0.25</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:fontWeight">400</item>
     </style>
 
     <style name="TextAppearance.MusicApp.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
-        <item name="android:textSize">45sp</item>
-        <item name="android:fontWeight">700</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:fontWeight">400</item>
     </style>
 
     <style name="TextAppearance.MusicApp.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
-        <item name="android:textSize">36sp</item>
-        <item name="android:fontWeight">600</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:fontWeight">400</item>
     </style>
 
     <style name="TextAppearance.MusicApp.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
-        <item name="android:textSize">22sp</item>
-        <item name="android:fontWeight">600</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontWeight">500</item>
     </style>
 
     <style name="TextAppearance.MusicApp.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
@@ -106,15 +108,18 @@
     <style name="TextAppearance.MusicApp.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
         <item name="android:textSize">16sp</item>
         <item name="android:lineHeight">24sp</item>
+        <item name="android:fontWeight">400</item>
     </style>
 
     <style name="TextAppearance.MusicApp.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
         <item name="android:textSize">14sp</item>
         <item name="android:lineHeight">20sp</item>
+        <item name="android:fontWeight">400</item>
     </style>
 
     <style name="TextAppearance.MusicApp.BodySmall" parent="TextAppearance.Material3.BodySmall">
         <item name="android:textSize">12sp</item>
+        <item name="android:fontWeight">400</item>
     </style>
 
     <style name="TextAppearance.MusicApp.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
@@ -129,16 +134,17 @@
 
     <style name="TextAppearance.MusicApp.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
         <item name="android:textSize">11sp</item>
+        <item name="android:fontWeight">500</item>
     </style>
 
     <style name="TextAppearance.MusicApp.Toolbar" parent="TextAppearance.Material3.TitleLarge">
         <item name="android:textSize">20sp</item>
-        <item name="android:fontWeight">600</item>
+        <item name="android:fontWeight">500</item>
     </style>
 
-    <!-- Circular button background for play/pause in Now Playing -->
+    <!-- Circular button background -->
     <style name="Widget.MusicApp.CircularButton" parent="Widget.Material3.Button.ElevatedButton">
-        <item name="cornerRadius">100dp</item>
+        <item name="cornerRadius">24dp</item>
         <item name="android:insetTop">0dp</item>
         <item name="android:insetBottom">0dp</item>
         <item name="android:insetLeft">0dp</item>
