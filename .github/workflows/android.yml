@@ -34,12 +34,12 @@ jobs:
           yes | sdkmanager --licenses
           sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
 
-      - name: Download Gradle 8.5
+      - name: Download Gradle 8.7
         run: |
-          curl -L -o gradle-8.5-bin.zip "https://services.gradle.org/distributions/gradle-8.5-bin.zip"
-          unzip -q gradle-8.5-bin.zip
-          echo "GRADLE_HOME=$PWD/gradle-8.5" >> $GITHUB_ENV
-          echo "$PWD/gradle-8.5/bin" >> $GITHUB_PATH
+          curl -L -o gradle-8.7-bin.zip "https://services.gradle.org/distributions/gradle-8.7-bin.zip"
+          unzip -q gradle-8.7-bin.zip
+          echo "GRADLE_HOME=$PWD/gradle-8.7" >> $GITHUB_ENV
+          echo "$PWD/gradle-8.7/bin" >> $GITHUB_PATH
 
       - name: Verify Gradle
         run: gradle --version
