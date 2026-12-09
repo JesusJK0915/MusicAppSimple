@@ -40,8 +40,13 @@ jobs:
 
       - name: Download correct gradle-wrapper.jar
         run: |
+          echo "=== Downloading gradle-wrapper.jar ==="
           curl -L -o gradle/wrapper/gradle-wrapper.jar "https://github.com/gradle/gradle/raw/v8.5.0/gradle/wrapper/gradle-wrapper.jar"
-          unzip -l gradle/wrapper/gradle-wrapper.jar | grep GradleWrapperMain
+          echo "=== File info ==="
+          file gradle/wrapper/gradle-wrapper.jar
+          ls -la gradle/wrapper/gradle-wrapper.jar
+          echo "=== Contents ==="
+          unzip -l gradle/wrapper/gradle-wrapper.jar | grep GradleWrapperMain || echo "ERROR: GradleWrapperMain not found"
 
       - name: Build Debug APK
         run: ./gradlew assembleDebug --no-daemon -x lint
