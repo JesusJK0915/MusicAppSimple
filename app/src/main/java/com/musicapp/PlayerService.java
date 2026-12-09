@@ -20,7 +20,7 @@ import android.support.v4.media.session.PlaybackStateCompat;
 import android.util.Log;
 
 import androidx.annotation.Nullable;
-import androidx.media.app.NotificationCompat;
+import androidx.core.app.NotificationCompat;
 import androidx.core.content.ContextCompat;
 
 import java.io.IOException;
@@ -243,7 +243,7 @@ public class PlayerService extends Service {
                 .addAction(prevAction)
                 .addAction(playPauseAction)
                 .addAction(nextAction)
-                .setStyle(new NotificationCompat.MediaStyle()
+                .setStyle(new androidx.media.app.NotificationCompat.MediaStyle()
                         .setMediaSession(mediaSession.getSessionToken())
                         .setShowActionsInCompactView(0, 1, 2))
                 .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
