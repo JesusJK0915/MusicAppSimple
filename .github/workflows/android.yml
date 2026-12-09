@@ -22,7 +22,6 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '21'
-          cache: 'gradle'
 
       - name: Use preinstalled Android SDK
         run: |
@@ -35,21 +34,18 @@ jobs:
           yes | sdkmanager --licenses
           sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
 
-      - name: Grant execute permission for gradlew
-        run: chmod +x ./gradlew
-
-      - name: Download correct gradle-wrapper.jar
+      - name: Download Gradle 8.5
         run: |
-          echo "=== Downloading gradle-wrapper.jar ==="
-          curl -L -o gradle/wrapper/gradle-wrapper.jar "https://github.com/gradle/gradle/raw/v8.5.0/gradle/wrapper/gradle-wrapper.jar"
-          echo "=== File info ==="
-          file gradle/wrapper/gradle-wrapper.jar
-          ls -la gradle/wrapper/gradle-wrapper.jar
-          echo "=== Contents ==="
-          unzip -l gradle/wrapper/gradle-wrapper.jar | grep GradleWrapperMain || echo "ERROR: GradleWrapperMain not found"
+          curl -L -o gradle-8.5-bin.zip "https://services.gradle.org/distributions/gradle-8.5-bin.zip"
+          unzip -q gradle-8.5-bin.zip
+          echo "GRADLE_HOME=$PWD/gradle-8.5" >> $GITHUB_ENV
+          echo "$PWD/gradle-8.5/bin" >> $GITHUB_PATH
+
+      - name: Verify Gradle
+        run: gradle --version
 
       - name: Build Debug APK
-        run: ./gradlew assembleDebug --no-daemon -x lint
+        run: gradle assembleDebug --no-daemon -x lint
 
       - name: Upload Debug APK
         uses: actions/upload-artifact@v4
