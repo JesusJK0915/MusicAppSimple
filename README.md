@@ -82,7 +82,7 @@ MusicAppSimple/
 ```
 
 ## 📄 Licencia
-MIT — úsalo libremente.
+MIT — úsalo libremente. (build: gradle-wrapper.jar 43KB OK)
 
 ---
 
