@@ -117,7 +117,7 @@ public class PlayerService extends Service {
     }
 
     public void playSong(Song song, int index) {
-        if (playlist.isEmpty() || index != currentIndex || !song.path.equals(getCurrentSong()?.path)) {
+        if (playlist.isEmpty() || index != currentIndex || getCurrentSong() == null || !song.path.equals(getCurrentSong().path)) {
             // Rebuild playlist from current song onwards
             // For simplicity, just play this song
             playlist.clear();
