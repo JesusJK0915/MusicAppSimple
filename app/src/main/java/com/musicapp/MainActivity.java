@@ -184,7 +184,6 @@ public class MainActivity extends AppCompatActivity {
                     MediaStore.Audio.Media.ALBUM_ID,
                     MediaStore.Audio.Media.DURATION,
                     MediaStore.Audio.Media.DATA,
-                    MediaStore.Audio.Media.ALBUM_ART_URI
             };
 
             try (Cursor cursor = getContentResolver().query(
@@ -202,8 +201,6 @@ public class MainActivity extends AppCompatActivity {
                     int albumIdCol = cursor.getColumnIndexOrThrow(MediaStore.Audio.Media.ALBUM_ID);
                     int durCol = cursor.getColumnIndexOrThrow(MediaStore.Audio.Media.DURATION);
                     int dataCol = cursor.getColumnIndexOrThrow(MediaStore.Audio.Media.DATA);
-                    int artCol = cursor.getColumnIndexOrThrow(MediaStore.Audio.Media.ALBUM_ART_URI);
-
                     while (cursor.moveToNext()) {
                         loadedSongs.add(new Song(
                                 cursor.getLong(idCol),
@@ -213,7 +210,7 @@ public class MainActivity extends AppCompatActivity {
                                 cursor.getLong(albumIdCol),
                                 cursor.getLong(durCol),
                                 cursor.getString(dataCol),
-                                cursor.getString(artCol)
+                                null
                         ));
                     }
                 }

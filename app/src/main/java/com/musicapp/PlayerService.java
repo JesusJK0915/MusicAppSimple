@@ -20,7 +20,7 @@ import android.support.v4.media.session.PlaybackStateCompat;
 import android.util.Log;
 
 import androidx.annotation.Nullable;
-import androidx.core.app.NotificationCompat;
+import androidx.media.app.NotificationCompat;
 import androidx.core.content.ContextCompat;
 
 import java.io.IOException;
