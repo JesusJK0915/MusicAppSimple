@@ -1,0 +1,36 @@
+<resources>
+    <!-- Material 3 Expressive Color Scheme -->
+    <color name="primary">#6C5CE7</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="primaryContainer">#EDE7FF</color>
+    <color name="onPrimaryContainer">#211A5E</color>
+
+    <color name="secondary">#00B8D4</color>
+    <color name="onSecondary">#FFFFFF</color>
+    <color name="secondaryContainer">#00363F</color>
+    <color name="onSecondaryContainer">#A8F0FF</color>
+
+    <color name="tertiary">#FF6B6B</color>
+    <color name="onTertiary">#FFFFFF</color>
+
+    <color name="surface">#FAFAFA</color>
+    <color name="onSurface">#1C1B1F</color>
+    <color name="surfaceContainer">#F0EFF4</color>
+    <color name="surfaceContainerLow">#F7F6FA</color>
+    <color name="surfaceContainerHigh">#E8E6EC</color>
+    <color name="surfaceContainerHighest">#E0DFE5</color>
+
+    <color name="outline">#79747E</color>
+    <color name="outlineVariant">#CAC4D0</color>
+
+    <color name="error">#BA1A1A</color>
+    <color name="onError">#FFFFFF</color>
+
+    <color name="scrim">#000000</color>
+
+    <!-- Dark theme colors (used when dark mode) -->
+    <color name="primary_dark">#B3A8FF</color>
+    <color name="onPrimary_dark">#38306E</color>
+    <color name="surface_dark">#1C1B1F</color>
+    <color name="onSurface_dark">#E6E1E5</color>
+</resources>

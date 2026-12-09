@@ -1,0 +1,9 @@
+﻿2026-12-09T11:06:08.8958471Z ##[group]Run echo "ANDROID_HOME=/usr/local/lib/android/sdk" >> $GITHUB_ENV
+2026-12-09T11:06:08.8959986Z [36;1mecho "ANDROID_HOME=/usr/local/lib/android/sdk" >> $GITHUB_ENV[0m
+2026-12-09T11:06:08.8961298Z [36;1mecho "/usr/local/lib/android/sdk/cmdline-tools/latest/bin" >> $GITHUB_PATH[0m
+2026-12-09T11:06:08.8962603Z [36;1mecho "/usr/local/lib/android/sdk/platform-tools" >> $GITHUB_PATH[0m
+2026-12-09T11:06:08.8998126Z shell: /usr/bin/bash -e {0}
+2026-12-09T11:06:08.8998762Z env:
+2026-12-09T11:06:08.8999726Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-09T11:06:08.9000937Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-09T11:06:08.9001893Z ##[endgroup]

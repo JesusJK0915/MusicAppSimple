@@ -1,0 +1,11 @@
+﻿2026-12-09T11:06:17.6019391Z ##[group]Run ./gradlew assembleDebug --no-daemon -x lint
+2026-12-09T11:06:17.6019672Z [36;1m./gradlew assembleDebug --no-daemon -x lint[0m
+2026-12-09T11:06:17.6046498Z shell: /usr/bin/bash -e {0}
+2026-12-09T11:06:17.6046652Z env:
+2026-12-09T11:06:17.6046831Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-09T11:06:17.6047121Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-09T11:06:17.6047347Z   ANDROID_HOME: /usr/local/lib/android/sdk
+2026-12-09T11:06:17.6047501Z ##[endgroup]
+2026-12-09T11:06:17.6689691Z Error: Could not find or load main class 
+2026-12-09T11:06:17.6690136Z Caused by: java.lang.ClassNotFoundException: 
+2026-12-09T11:06:17.6767487Z ##[error]Process completed with exit code 1.

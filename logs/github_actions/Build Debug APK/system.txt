@@ -1,0 +1,8 @@
+2026-12-09T11:06:04.7020000Z Requested labels: ubuntu-latest
+2026-12-09T11:06:04.7020000Z Job defined at: JesusJK0915/MusicAppSimple/.github/workflows/android.yml@refs/heads/main
+2026-12-09T11:06:04.7020000Z Waiting for a runner to pick up this job...
+2026-12-09T11:06:04.7050000Z Job is waiting for a hosted runner to come online.
+2026-12-09T11:06:04.7020000Z Evaluating build.if
+2026-12-09T11:06:04.7020000Z Evaluating: success()
+2026-12-09T11:06:04.7020000Z Result: true
+2026-12-09T11:06:04.7040000Z Job is about to start running on the hosted runner: GitHub Actions 1000000736

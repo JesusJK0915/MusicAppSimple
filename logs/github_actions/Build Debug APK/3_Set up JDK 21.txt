@@ -1,0 +1,32 @@
+﻿2026-12-09T11:06:08.5400706Z ##[group]Run actions/setup-java@v4
+2026-12-09T11:06:08.5401854Z with:
+2026-12-09T11:06:08.5402666Z   distribution: temurin
+2026-12-09T11:06:08.5403813Z   java-version: 21
+2026-12-09T11:06:08.5404636Z   cache: gradle
+2026-12-09T11:06:08.5405477Z   java-package: jdk
+2026-12-09T11:06:08.5406357Z   check-latest: false
+2026-12-09T11:06:08.5407244Z   server-id: github
+2026-12-09T11:06:08.5408110Z   server-username: GITHUB_ACTOR
+2026-12-09T11:06:08.5409340Z   server-password: GITHUB_TOKEN
+2026-12-09T11:06:08.5410383Z   overwrite-settings: true
+2026-12-09T11:06:08.5411352Z   job-status: success
+2026-12-09T11:06:08.5421439Z   token: ***
+2026-12-09T11:06:08.5422310Z ##[endgroup]
+2026-12-09T11:06:08.6641637Z ##[warning]setup-java v4 is deprecated and will no longer receive updates. Please migrate to actions/setup-java@v5.
+2026-12-09T11:06:08.6649415Z ##[group]Installed distributions
+2026-12-09T11:06:08.6820592Z Resolved Java 21.0.13+2 from tool-cache
+2026-12-09T11:06:08.6821945Z Setting Java 21.0.13+2 as the default
+2026-12-09T11:06:08.6828819Z (node:2201) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-09T11:06:08.6830890Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-09T11:06:08.6832137Z Creating toolchains.xml for JDK version 21 from temurin
+2026-12-09T11:06:08.6893420Z Writing to /home/runner/.m2/toolchains.xml
+2026-12-09T11:06:08.6894270Z 
+2026-12-09T11:06:08.6894631Z Java configuration:
+2026-12-09T11:06:08.6895349Z   Distribution: temurin
+2026-12-09T11:06:08.6896081Z   Version: 21.0.13+2
+2026-12-09T11:06:08.6897164Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-09T11:06:08.6898151Z 
+2026-12-09T11:06:08.6899313Z ##[endgroup]
+2026-12-09T11:06:08.6918391Z Creating settings.xml with server-id: github
+2026-12-09T11:06:08.6920577Z Writing to /home/runner/.m2/settings.xml
+2026-12-09T11:06:08.8775906Z gradle cache is not found

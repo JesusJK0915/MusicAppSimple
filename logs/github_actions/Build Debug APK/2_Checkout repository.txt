@@ -1,0 +1,73 @@
+﻿2026-12-09T11:06:07.7559864Z ##[group]Run actions/checkout@v4
+2026-12-09T11:06:07.7560400Z with:
+2026-12-09T11:06:07.7560683Z   repository: JesusJK0915/MusicAppSimple
+2026-12-09T11:06:07.7563154Z   token: ***
+2026-12-09T11:06:07.7563417Z   ssh-strict: true
+2026-12-09T11:06:07.7563689Z   ssh-user: git
+2026-12-09T11:06:07.7563970Z   persist-credentials: true
+2026-12-09T11:06:07.7564273Z   clean: true
+2026-12-09T11:06:07.7564550Z   sparse-checkout-cone-mode: true
+2026-12-09T11:06:07.7564876Z   fetch-depth: 1
+2026-12-09T11:06:07.7565150Z   fetch-tags: false
+2026-12-09T11:06:07.7565425Z   show-progress: true
+2026-12-09T11:06:07.7565712Z   lfs: false
+2026-12-09T11:06:07.7565988Z   submodules: false
+2026-12-09T11:06:07.7566274Z   set-safe-directory: true
+2026-12-09T11:06:07.7566591Z   allow-unsafe-pr-checkout: false
+2026-12-09T11:06:07.7566998Z ##[endgroup]
+2026-12-09T11:06:07.9428756Z Syncing repository: JesusJK0915/MusicAppSimple
+2026-12-09T11:06:07.9431302Z ##[group]Getting Git version info
+2026-12-09T11:06:07.9432192Z Working directory is '/home/runner/work/MusicAppSimple/MusicAppSimple'
+2026-12-09T11:06:07.9433578Z [command]/usr/bin/git version
+2026-12-09T11:06:07.9434138Z git version 2.56.1
+2026-12-09T11:06:07.9451163Z ##[endgroup]
+2026-12-09T11:06:07.9458333Z Temporarily overriding HOME='/home/runner/work/_temp/fcd73ce0-1b62-4829-a9ee-2cac37720896' before making global git config changes
+2026-12-09T11:06:07.9460189Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-09T11:06:07.9463522Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/MusicAppSimple/MusicAppSimple
+2026-12-09T11:06:07.9525404Z Deleting the contents of '/home/runner/work/MusicAppSimple/MusicAppSimple'
+2026-12-09T11:06:07.9528951Z ##[group]Initializing the repository
+2026-12-09T11:06:07.9533288Z [command]/usr/bin/git init /home/runner/work/MusicAppSimple/MusicAppSimple
+2026-12-09T11:06:07.9618496Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-09T11:06:07.9620295Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-09T11:06:07.9622505Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-09T11:06:07.9623473Z hint: call:
+2026-12-09T11:06:07.9629324Z hint:
+2026-12-09T11:06:07.9629940Z hint: 	git config --global init.defaultBranch <name>
+2026-12-09T11:06:07.9630613Z hint:
+2026-12-09T11:06:07.9631184Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-09T11:06:07.9632130Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-09T11:06:07.9632928Z hint:
+2026-12-09T11:06:07.9633373Z hint: 	git branch -m <name>
+2026-12-09T11:06:07.9633863Z hint:
+2026-12-09T11:06:07.9634500Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-09T11:06:07.9635559Z Initialized empty Git repository in /home/runner/work/MusicAppSimple/MusicAppSimple/.git/
+2026-12-09T11:06:07.9645257Z [command]/usr/bin/git remote add origin https://github.com/JesusJK0915/MusicAppSimple
+2026-12-09T11:06:07.9701543Z ##[endgroup]
+2026-12-09T11:06:07.9702516Z ##[group]Disabling automatic garbage collection
+2026-12-09T11:06:07.9704523Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-09T11:06:07.9742156Z ##[endgroup]
+2026-12-09T11:06:07.9743011Z ##[group]Setting up auth
+2026-12-09T11:06:07.9748011Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-09T11:06:07.9791151Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-09T11:06:08.0193197Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-09T11:06:08.0226124Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-09T11:06:08.0467454Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-09T11:06:08.0502409Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-09T11:06:08.0744397Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-09T11:06:08.0783628Z ##[endgroup]
+2026-12-09T11:06:08.0784600Z ##[group]Fetching the repository
+2026-12-09T11:06:08.0791820Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +13bdb1d75ba0d15ff159e7ab1902194f1978eea9:refs/remotes/origin/main
+2026-12-09T11:06:08.4746390Z From https://github.com/JesusJK0915/MusicAppSimple
+2026-12-09T11:06:08.4748754Z  * [new ref]         13bdb1d75ba0d15ff159e7ab1902194f1978eea9 -> origin/main
+2026-12-09T11:06:08.4753112Z ##[endgroup]
+2026-12-09T11:06:08.4754140Z ##[group]Determining the checkout info
+2026-12-09T11:06:08.4755324Z ##[endgroup]
+2026-12-09T11:06:08.4757472Z [command]/usr/bin/git sparse-checkout disable
+2026-12-09T11:06:08.4801980Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-09T11:06:08.4827706Z ##[group]Checking out the ref
+2026-12-09T11:06:08.4830383Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-09T11:06:08.4946823Z Switched to a new branch 'main'
+2026-12-09T11:06:08.4951676Z branch 'main' set up to track 'origin/main'.
+2026-12-09T11:06:08.4958230Z ##[endgroup]
+2026-12-09T11:06:08.4994718Z [command]/usr/bin/git log -1 --format=%H
+2026-12-09T11:06:08.5015175Z 13bdb1d75ba0d15ff159e7ab1902194f1978eea9

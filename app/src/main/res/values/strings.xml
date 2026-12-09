@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MusicApp</string>
+    <string name="play_pause">Reproducir/Pausar</string>
+    <string name="next">Siguiente</string>
+    <string name="previous">Anterior</string>
+    <string name="close">Cerrar</string>
+    <string name="permission_rationale">Se necesita permiso para acceder a tus archivos de música</string>
+</resources>
